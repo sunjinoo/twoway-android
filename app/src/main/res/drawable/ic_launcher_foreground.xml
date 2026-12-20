@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- فقاعة الطرف الأول: بنفسجي -->
+    <path
+        android:fillColor="#7C5CFF"
+        android:pathData="M62,33 H80 A8,8 0 0 1 88,41 V51 A8,8 0 0 1 80,59 H62 A8,8 0 0 1 54,51 V41 A8,8 0 0 1 62,33 Z" />
+    <path
+        android:fillColor="#7C5CFF"
+        android:pathData="M60,58 L54,67 L72,58 Z" />
+
+    <!-- فقاعة الطرف التاني: أزرق -->
+    <path
+        android:fillColor="#3AA0FF"
+        android:pathData="M28,49 H46 A8,8 0 0 1 54,57 V67 A8,8 0 0 1 46,75 H28 A8,8 0 0 1 20,67 V57 A8,8 0 0 1 28,49 Z" />
+    <path
+        android:fillColor="#3AA0FF"
+        android:pathData="M48,74 L54,83 L36,74 Z" />
+
+    <!-- نقطة الوصل بين الطرفين -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.92"
+        android:pathData="M54,44m-3,0a3,3 0 1,0 6,0a3,3 0 1,0 -6,0" />
+</vector>

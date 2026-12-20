@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- خلفية الأيقونة: كحلي غامق مع هالة بنفسجي -->
+    <path
+        android:fillColor="#0A0A11"
+        android:pathData="M0,0h108v108h-108z" />
+    <path
+        android:fillColor="#171232"
+        android:pathData="M54,10m-46,0a46,46 0 1,0 92,0a46,46 0 1,0 -92,0" />
+    <path
+        android:fillColor="#241a4d"
+        android:pathData="M30,20m-26,0a26,26 0 1,0 52,0a26,26 0 1,0 -52,0" />
+</vector>
