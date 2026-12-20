@@ -573,7 +573,7 @@ fun MessageRow(
                                     Column(Modifier.padding(6.dp)) {
                                         Text(c.nameOf(parent.seat), color = Accent2, fontSize = 10.sp)
                                         Text(
-                                            parent.deletedAt != null ? "رسالة محذوفة" : (parent.body ?: parent.sticker ?: ""),
+                                            if (parent.deletedAt != null) "رسالة محذوفة" else (parent.body ?: parent.sticker ?: ""),
                                             color = Muted, fontSize = 11.sp, maxLines = 1
                                         )
                                     }
